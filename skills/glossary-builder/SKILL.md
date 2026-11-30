@@ -55,3 +55,5 @@ If the source contains conflicting definitions, include each meaning with its ow
 If text is empty or invalid, identify the input problem and request a readable excerpt.
 
 Preserve the source wording when citing a definition.
+
+Release qualification: cite the exact source wording.
